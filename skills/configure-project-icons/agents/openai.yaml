@@ -1,0 +1,4 @@
+interface:
+  display_name: "配置项目图标"
+  short_description: "从 Google Play 获取官方图标，发布到 OSS 并验证后台项目配置"
+  default_prompt: "使用 $configure-project-icons，根据我提供的项目代码和 Google Play 链接配置项目图标。"

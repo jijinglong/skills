@@ -6,6 +6,7 @@ Jijinglong 自有技能、第三方原样收录与注明来源的维护版本仓
 | ------------------------------------------------------------------------------------ | -------------------------------------------------------------- |
 | [ai-video-directing](skills/ai-video-directing/SKILL.md)                             | 将剧本组织成 AI 视频生成段，设计摄影、动作、节奏与首帧。       |
 | [character-design](skills/character-design/SKILL.md)                                 | 设计角色身份、定妆板、换装与跨图一致性。                       |
+| [configure-project-icons](skills/configure-project-icons/SKILL.md) | 从 Google Play 提取官方图标，上传至 OSS，并回读项目后台验证。 |
 | [seedance-2-5-prompt](skills/seedance-2-5-prompt/SKILL.md)                           | 编写和审查 Seedance 2.5 的提示词与生成方案。                   |
 | [tag-character-assets](skills/tag-character-assets/SKILL.md)                         | 按项目字典标注角色素材，并校验候选标签。                       |
 | [designing-product-showcase-cards](skills/designing-product-showcase-cards/SKILL.md) | 精选素材并用代码设计产品展示卡片，校准构图、层次与响应式呈现。 |
