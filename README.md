@@ -14,6 +14,7 @@ Jijinglong 自有技能、第三方原样收录与注明来源的维护版本仓
 | [tiktok-creative-structure](skills/tiktok-creative-structure/SKILL.md)               | 将 TikTok Creative Codes 应用到开场、剧情推进与结尾审查。      |
 | [short-video-remake](skills/short-video-remake/SKILL.md)                             | 拆解参考短视频，挑选和生成素材，建立剧本与分镜并同步 Spark。    |
 | [singing-voice-conversion](skills/singing-voice-conversion/SKILL.md)                 | 转换现有演唱的音色，对齐原唱，回混伴奏并替换成片音轨。        |
+| [design-voice-profiles](skills/design-voice-profiles/SKILL.md)                       | 设计原创配音声线，按六维标签持续扩库并编写提示词和试听稿。     |
 | [create-combat-effects](skills/create-combat-effects/SKILL.md)                     | 制作刀光、命中停顿、火花和震屏，附可逐帧取样的战斗时间轴模块。 |
 | [create-procedural-pixel-effects](skills/create-procedural-pixel-effects/SKILL.md)   | 用代码制作像素特效和角色短招式，导出透明图集与帧数据。         |
 | [abstract-dance-motion](skills/abstract-dance-motion/SKILL.md)                       | 含离线舞步预览、7 条 BVH 和线条小人开收场。[完整动作包](https://github.com/jijinglong/skills/releases/tag/abstract-dance-motion-library-v1)可单独下载。 |
